@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "FormCheck AI",
+    "slug": "formcheck-ai",
+    "scheme": "formcheckai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.formcheck.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "기준 스캔과 현재 스캔 촬영을 위해 카메라 접근이 필요합니다.",
+        "NSPhotoLibraryUsageDescription": "기존 촬영 사진을 선택해 스캔 결과를 비교하기 위해 사진 접근이 필요합니다."
+      }
+    },
+    "android": {
+      "package": "com.formcheck.ai"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "비교 스캔용 이미지를 불러오기 위해 사진 접근이 필요합니다.",
+          "cameraPermission": "기준 스캔과 현재 스캔 촬영을 위해 카메라 접근이 필요합니다."
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}
